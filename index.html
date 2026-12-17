@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nazarova Asaloy — Full-stack dasturchi & UI/UX dizayner</title>
+  <meta name="description" content="Nazarova Asaloy — Node.js, Python, HTML, CSS va UI/UX bo'yicha dasturchi. Loyihalar, ko'nikmalar va aloqa." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <header class="nav" id="nav">
+    <a href="#home" class="logo">asaloy<span>.dev</span></a>
+    <nav>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">Men haqimda</a></li>
+        <li><a href="#skills">Ko'nikmalar</a></li>
+        <li><a href="#projects">Loyihalar</a></li>
+        <li><a href="#process">Jarayon</a></li>
+        <li><a href="#contact" class="btn btn-small">Bog'lanish</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Mavzuni almashtirish">◐</button>
+      <button class="burger" id="burger" aria-label="Menyu" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-text">
+        <p class="eyebrow reveal"><span class="dot"></span> Yangi loyihalarga ochiqman</p>
+        <h1 class="reveal">Salom, men <span class="grad">Nazarova Asaloy</span></h1>
+        <p class="hero-role reveal">
+          <span class="mono">&gt;</span> <span id="typed"></span><span class="caret">|</span>
+        </p>
+        <p class="hero-sub reveal">
+          Chiroyli interfeyslarni loyihalayman va ularni ishonchli kod bilan hayotga tatbiq etaman —
+          Figma maketidan tortib Node.js va Python backendigacha.
+        </p>
+        <div class="hero-cta reveal">
+          <a href="#projects" class="btn">Loyihalarni ko'rish →</a>
+          <a href="#contact" class="btn btn-ghost">Bog'lanish</a>
+        </div>
+        <ul class="stats reveal">
+          <li><strong data-count="20">0</strong><span>+ loyiha</span></li>
+          <li><strong data-count="5">0</strong><span>texnologiya</span></li>
+          <li><strong data-count="100">0</strong><span>% ishtiyoq</span></li>
+        </ul>
+      </div>
+
+      <div class="hero-visual reveal" aria-hidden="true">
+        <div class="code-card">
+          <div class="code-head"><i></i><i></i><i></i><span>asaloy.js</span></div>
+<pre><code><span class="k">const</span> <span class="v">asaloy</span> = {
+  <span class="p">rol</span>: <span class="s">"Full-stack dasturchi"</span>,
+  <span class="p">frontend</span>: [<span class="s">"HTML"</span>, <span class="s">"CSS"</span>, <span class="s">"JS"</span>],
+  <span class="p">backend</span>: [<span class="s">"Node.js"</span>, <span class="s">"Python"</span>],
+  <span class="p">dizayn</span>: <span class="s">"UI/UX · Figma"</span>,
+  <span class="p">motto</span>: <span class="s">"Foydalanuvchi birinchi"</span>,
+};
+
+<span class="v">asaloy</span>.<span class="f">build</span>(<span class="s">"g'oyangiz"</span>); <span class="c">// ✨</span></code></pre>
+        </div>
+        <div class="float-chip chip-1">⚡ Node.js</div>
+        <div class="float-chip chip-2">🐍 Python</div>
+        <div class="float-chip chip-3">🎨 UI/UX</div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="section-head reveal">
+        <span class="num">01</span>
+        <h2>Men haqimda</h2>
+      </div>
+      <div class="about-grid">
+        <div class="avatar reveal">
+          <div class="avatar-inner">NA</div>
+          <!-- Rasm qo'yish uchun: <img src="asaloy.jpg" alt="Nazarova Asaloy"> -->
+        </div>
+        <div class="about-text reveal">
+          <p>
+            Men <strong>Nazarova Asaloy</strong> — dizayn va dasturlash chorrahasida ishlaydigan
+            dasturchiman. Menga eng yoqadigan narsa — murakkab muammoni oddiy, tushunarli va
+            chiroyli yechimga aylantirish.
+          </p>
+          <p>
+            Ishni har doim foydalanuvchidan boshlayman: kim ishlatadi, nima qiyin, qanday qilib
+            osonroq qilish mumkin. Keyin maketni <strong>Figma</strong>da chizaman, interfeysni
+            <strong>HTML/CSS</strong> bilan aniq va moslashuvchan qilib yig'aman, server tomonini esa
+            <strong>Node.js</strong> yoki <strong>Python</strong>da yozaman.
+          </p>
+          <div class="traits">
+            <div class="trait"><span>🎯</span><div><b>Detallarga e'tibor</b><small>Har bir piksel va har bir qator kod muhim</small></div></div>
+            <div class="trait"><span>📱</span><div><b>Responsive</b><small>Telefon, planshet, kompyuter — hammasida chiroyli</small></div></div>
+            <div class="trait"><span>🚀</span><div><b>Tez o'rganaman</b><small>Yangi texnologiyalarni tez o'zlashtiraman</small></div></div>
+            <div class="trait"><span>🤝</span><div><b>Jamoaviy ish</b><small>Ochiq muloqot va aniq muddatlar</small></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section" id="skills">
+      <div class="section-head reveal">
+        <span class="num">02</span>
+        <h2>Ko'nikmalar</h2>
+      </div>
+      <div class="skills-grid">
+        <article class="skill-card reveal">
+          <div class="skill-icon" style="--c:#e34f26">&lt;/&gt;</div>
+          <h3>HTML5</h3>
+          <p>Semantik, qulay (accessible) va SEO uchun to'g'ri tuzilgan sahifalar.</p>
+          <div class="bar"><span style="--w:95%"></span></div>
+        </article>
+        <article class="skill-card reveal">
+          <div class="skill-icon" style="--c:#2965f1">{ }</div>
+          <h3>CSS3</h3>
+          <p>Flexbox, Grid, animatsiyalar, responsive dizayn va dizayn tizimlari.</p>
+          <div class="bar"><span style="--w:92%"></span></div>
+        </article>
+        <article class="skill-card reveal">
+          <div class="skill-icon" style="--c:#68a063">⬢</div>
+          <h3>Node.js</h3>
+          <p>Express bilan REST API, autentifikatsiya, ma'lumotlar bazasi bilan ishlash.</p>
+          <div class="bar"><span style="--w:85%"></span></div>
+        </article>
+        <article class="skill-card reveal">
+          <div class="skill-icon" style="--c:#ffd43b">🐍</div>
+          <h3>Python</h3>
+          <p>Skriptlar, avtomatlashtirish, Telegram botlar va backend xizmatlar.</p>
+          <div class="bar"><span style="--w:85%"></span></div>
+        </article>
+        <article class="skill-card reveal">
+          <div class="skill-icon" style="--c:#a259ff">✦</div>
+          <h3>UI/UX dizayn</h3>
+          <p>Figma, wireframe, prototip, foydalanuvchi tadqiqoti va dizayn tizimi.</p>
+          <div class="bar"><span style="--w:90%"></span></div>
+        </article>
+        <article class="skill-card reveal">
+          <div class="skill-icon" style="--c:#f0db4f">JS</div>
+          <h3>JavaScript</h3>
+          <p>DOM, asinxron kod, fetch API va interaktiv interfeyslar.</p>
+          <div class="bar"><span style="--w:88%"></span></div>
+        </article>
+      </div>
+      <div class="tools reveal">
+        <span>Git</span><span>GitHub</span><span>Figma</span><span>Express</span><span>MongoDB</span>
+        <span>SQL</span><span>REST API</span><span>VS Code</span><span>npm</span><span>Telegram Bot API</span>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <div class="section-head reveal">
+        <span class="num">03</span>
+        <h2>Loyihalar</h2>
+      </div>
+      <div class="filters reveal" role="tablist">
+        <button class="filter active" data-filter="all">Hammasi</button>
+        <button class="filter" data-filter="web">Web</button>
+        <button class="filter" data-filter="backend">Backend</button>
+        <button class="filter" data-filter="design">UI/UX</button>
+      </div>
+      <div class="projects-grid">
+        <article class="project reveal" data-cat="web backend">
+          <div class="project-thumb t1"><span>🛍️</span></div>
+          <div class="project-body">
+            <h3>Onlayn do'kon</h3>
+            <p>Mahsulotlar katalogi, savat va buyurtma tizimi. Frontend toza HTML/CSS/JS, backend Node.js + Express.</p>
+            <ul class="tags"><li>Node.js</li><li>Express</li><li>MongoDB</li></ul>
+            <div class="project-links"><a href="#">Demo ↗</a><a href="#">GitHub ↗</a></div>
+          </div>
+        </article>
+        <article class="project reveal" data-cat="design">
+          <div class="project-thumb t2"><span>📱</span></div>
+          <div class="project-body">
+            <h3>Fitnes ilova dizayni</h3>
+            <p>Mobil ilova uchun to'liq UX tadqiqot, wireframe va Figma'da interaktiv prototip.</p>
+            <ul class="tags"><li>Figma</li><li>UX Research</li><li>Prototip</li></ul>
+            <div class="project-links"><a href="#">Figma ↗</a><a href="#">Case study ↗</a></div>
+          </div>
+        </article>
+        <article class="project reveal" data-cat="backend">
+          <div class="project-thumb t3"><span>🤖</span></div>
+          <div class="project-body">
+            <h3>Telegram bot</h3>
+            <p>Python'da yozilgan bot: foydalanuvchilarni ro'yxatga olish, eslatmalar va admin panel.</p>
+            <ul class="tags"><li>Python</li><li>aiogram</li><li>SQLite</li></ul>
+            <div class="project-links"><a href="#">Bot ↗</a><a href="#">GitHub ↗</a></div>
+          </div>
+        </article>
+        <article class="project reveal" data-cat="web design">
+          <div class="project-thumb t4"><span>☕</span></div>
+          <div class="project-body">
+            <h3>Kafe uchun landing</h3>
+            <p>Dizayndan kodgacha: brend ranglari, menyu bo'limi va to'liq moslashuvchan sahifa.</p>
+            <ul class="tags"><li>HTML</li><li>CSS</li><li>Figma</li></ul>
+            <div class="project-links"><a href="#">Demo ↗</a><a href="#">GitHub ↗</a></div>
+          </div>
+        </article>
+        <article class="project reveal" data-cat="backend web">
+          <div class="project-thumb t5"><span>✅</span></div>
+          <div class="project-body">
+            <h3>Vazifalar menejeri</h3>
+            <p>REST API va interfeys: vazifa qo'shish, filtrlash, muddatlar va foydalanuvchi akkaunti.</p>
+            <ul class="tags"><li>Node.js</li><li>JWT</li><li>JavaScript</li></ul>
+            <div class="project-links"><a href="#">Demo ↗</a><a href="#">GitHub ↗</a></div>
+          </div>
+        </article>
+        <article class="project reveal" data-cat="backend">
+          <div class="project-thumb t6"><span>📊</span></div>
+          <div class="project-body">
+            <h3>Ma'lumot tahlili skripti</h3>
+            <p>Excel/CSV fayllarni avtomatik qayta ishlash va hisobot yaratuvchi Python vositasi.</p>
+            <ul class="tags"><li>Python</li><li>pandas</li><li>Avtomatlashtirish</li></ul>
+            <div class="project-links"><a href="#">GitHub ↗</a></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="section" id="process">
+      <div class="section-head reveal">
+        <span class="num">04</span>
+        <h2>Qanday ishlayman</h2>
+      </div>
+      <ol class="process">
+        <li class="reveal"><span class="step">1</span><h3>Tadqiqot</h3><p>Maqsad, auditoriya va muammoni aniqlayman.</p></li>
+        <li class="reveal"><span class="step">2</span><h3>Dizayn</h3><p>Wireframe → Figma maket → prototip.</p></li>
+        <li class="reveal"><span class="step">3</span><h3>Dasturlash</h3><p>HTML/CSS frontend, Node.js yoki Python backend.</p></li>
+        <li class="reveal"><span class="step">4</span><h3>Test va ishga tushirish</h3><p>Tekshiraman, tezlashtiraman va internetga chiqaraman.</p></li>
+      </ol>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+      <div class="contact-card reveal">
+        <div>
+          <span class="num">05</span>
+          <h2>Birgalikda nimadir yaratamizmi?</h2>
+          <p>Loyiha, hamkorlik yoki shunchaki savol bo'lsa — yozing, tez javob beraman.</p>
+          <ul class="contact-list">
+            <li><span>✉️</span><a href="mailto:asaloy@example.com">asaloynazarova86@gmail.com</a></li>
+            <li><span>✈️</span><a href="https://t.me/Nasaloy" target="_blank" rel="noopener">@username</a></li>
+            <li><span>💻</span><a href="https://github.com/username" target="_blank" rel="noopener">github.com/nazarova09</a></li>
+            <li><span>📍</span>O'zbekiston</li>
+          </ul>
+        </div>
+        <form class="contact-form" id="contactForm" novalidate>
+          <label>Ismingiz<input type="text" name="name" required placeholder="Ismingiz" /></label>
+          <label>Email<input type="email" name="email" required placeholder="email@misol.uz" /></label>
+          <label>Xabar<textarea name="message" rows="4" required placeholder="Loyihangiz haqida yozing..."></textarea></label>
+          <button type="submit" class="btn">Yuborish →</button>
+          <p class="form-note" id="formNote" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Nazarova Asaloy.</p>
+    <a href="#home" class="to-top" aria-label="Yuqoriga">↑</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
